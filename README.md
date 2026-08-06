@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Testimony Sani 👋
 
-<!--
-**oshesani/oshesani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI-assisted Software Developer who enjoys identifying real-world problems and building practical software to solve them.
 
-Here are some ideas to get you started:
+Most of my projects begin with a problem I've personally experienced. I enjoy turning those problems into products that are practical, easy to use, and continuously improved through iteration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current interests include AI applications, SaaS platforms, developer tools, and software that helps people work or learn more effectively.
+
+---
+
+## 🚀 Featured Projects
+
+### OSHE
+
+A WhatsApp-first Website SaaS that helps small businesses create professional websites with built-in ordering, business management, and a reusable Blueprint Engine for rapidly generating business websites.
+
+**Status:** Beta
+
+---
+
+### ExplainBeta
+
+An AI-powered learning platform that explains difficult concepts using beginner-friendly language, real-world analogies, and lightweight SVG-based visual animations.
+
+---
+
+## 🛠 Technologies
+
+### Frontend
+
+- Next.js
+- React
+- TypeScript
+- JavaScript
+- HTML
+- CSS
+- Tailwind CSS
+
+### Backend
+
+- Node.js
+- Express.js
+- REST APIs
+- Supabase
+
+### CMS & Web
+
+- WordPress
+- PHP
+
+### AI
+
+- AI-assisted Development
+- Prompt Engineering
+- Gemini API Integration
+
+### Deployment
+
+- Vercel
+- Render
+
+---
+
+## 📫 Connect
+
+- Email: your.email@example.com
+- LinkedIn: Coming soon
