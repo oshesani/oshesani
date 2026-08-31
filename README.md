@@ -63,5 +63,5 @@ An AI-powered learning platform that explains difficult concepts using beginner-
 
 ## 📫 Connect
 
-- Email: your.email@example.com
-- LinkedIn: Coming soon
+- Email: oshesani00@gmail.com
+- LinkedIn: https://www.linkedin.com/in/testimony-sani-osheizare-69b202428
